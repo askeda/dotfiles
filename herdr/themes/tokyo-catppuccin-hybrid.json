@@ -1,5 +1,5 @@
 {
-  "background": "#161616",
+  "background": "#191919",
   "foreground": "#c0caf5",
   "selection": "#585b70",
   "cursor": "#c0caf5",
@@ -8,7 +8,7 @@
     "#414868", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#c0caf5"
   ],
   "colors": {
-    "background": "#161616",
+    "background": "#191919",
     "canvas": "#1b1b1b",
     "chrome": "#1b1b1b",
     "surface": "#212121",

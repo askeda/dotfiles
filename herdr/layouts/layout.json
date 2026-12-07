@@ -102,8 +102,8 @@
                   "gap": 8,
                   "lone": true,
                   "focus": {
-                    "width": 2,
-                    "color": "accent"
+                    "width": 1.5,
+                    "color": "border"
                   }
                 }
               }
