@@ -11,6 +11,8 @@
       "tab.inactiveBackground": "#1b1b1b",
       "tab.unfocusedInactiveBackground": "#1b1b1b",
       "editor.background": "#161616",
+      "editorGroup.emptyBackground": "#161616",
+      "editorPane.background": "#161616",
       "editorGutter.background": "#161616",
       "breadcrumb.background": "#161616",
       "editorGroupHeader.noTabsBackground": "#161616",
