@@ -32,5 +32,8 @@
   },
   "theme": "dark-ansi",
   "editorMode": "vim",
-  "voiceEnabled": false
+  "voiceEnabled": false,
+  "skillOverrides": {
+    "ship-local": "off"
+  }
 }
